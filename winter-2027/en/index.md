@@ -32,37 +32,33 @@ school_label: winter school
 ## Speakers
 
 <div class="speaker-cards speaker-cards--photo">
-  <div class="speaker-card speaker-card--photo">
-    <img src="/assets/gwenael-joret.webp" alt="Gwenaël Joret" class="speaker-card__photo" />
-    <div class="speaker-card__info">
-      <h3><a href="https://gjoret.be/">Gwenaël Joret</a></h3>
-      <p>Université libre de Bruxelles</p>
+  <article class="speaker-profile">
+    <div class="speaker-card speaker-card--photo">
+      <img src="/assets/gwenael-joret.webp" alt="Gwenaël Joret" class="speaker-card__photo" />
+      <div class="speaker-card__info">
+        <h3><a href="https://gjoret.be/">Gwenaël Joret</a></h3>
+        <p>Université libre de Bruxelles</p>
+      </div>
     </div>
-  </div>
-  <div class="speaker-card speaker-card--photo">
-    <img src="/assets/szymon-torunczyk.webp" alt="Szymon Toruńczyk" class="speaker-card__photo" />
-    <div class="speaker-card__info">
-      <h3><a href="https://www.mimuw.edu.pl/~szymtor/">Szymon Toruńczyk</a></h3>
-      <p>University of Warsaw</p>
+    <p class="speaker-card__bio">Gwenaël Joret is a professor of computer science at the Université libre de Bruxelles. His research in combinatorics spans graph theory, partial orders, and combinatorial optimization. He studies how forbidding a pattern shapes a graph and how many linear orders are needed to describe a partial order. With coauthors, he settled the planar queue-number conjecture, a longstanding question about how to arrange the edges of a planar graph. Their proof shows that every planar graph fits inside a product built from a path and a graph of bounded treewidth. His work on tree minors gives a sharp bound relating how many disjoint models of a tree fit in a graph to how many vertices must be removed to destroy every model.</p>
+  </article>
+  <article class="speaker-profile">
+    <div class="speaker-card speaker-card--photo">
+      <img src="/assets/szymon-torunczyk.webp" alt="Szymon Toruńczyk" class="speaker-card__photo" />
+      <div class="speaker-card__info">
+        <h3><a href="https://www.mimuw.edu.pl/~szymtor/">Szymon Toruńczyk</a></h3>
+        <p>University of Warsaw</p>
+      </div>
     </div>
-  </div>
+    <p class="speaker-card__bio">Szymon Toruńczyk is an associate professor at the University of Warsaw. His research spans graph algorithms, finite model theory, and database theory. He introduced flip-width, a measure of graph structure defined by a pursuit game, and leads the ERC-funded BUKA project. With coauthors, he proved in November 2026 that first-order model checking is fixed-parameter tractable on every monadically dependent graph class, establishing the limits of FO-model checking.</p>
+  </article>
 </div>
-
-<p class="speaker-card__bio">Gwenaël Joret is a professor of computer science at the Université libre de Bruxelles. His research in combinatorics spans graph theory, partial orders, and combinatorial optimization. He studies how forbidding a pattern shapes a graph and how many linear orders are needed to describe a partial order. With coauthors, he settled the planar queue-number conjecture, a longstanding question about how to arrange the edges of a planar graph. Their proof shows that every planar graph fits inside a product built from a path and a graph of bounded treewidth. His work on tree minors gives a sharp bound relating how many disjoint models of a tree fit in a graph to how many vertices must be removed to destroy every model.</p>
-
-<p class="speaker-card__bio">Szymon Toruńczyk is an associate professor at the University of Warsaw. His research spans graph algorithms, finite model theory, and database theory. He introduced flip-width, a measure of graph structure defined by a pursuit game, and leads the ERC-funded BUKA project. With coauthors, he proved in November 2026 that first-order model checking is fixed-parameter tractable on every monadically dependent graph class, establishing the limits of FO-model checking. <a href="https://sites.google.com/view/buka-project/home">BUKA project</a></p>
 
 <p><small>Portraits from <a href="https://gjoret.be/">Gwenaël Joret’s homepage</a> and <a href="https://www.mimuw.edu.pl/~szymtor/">Szymon Toruńczyk’s homepage</a>.</small></p>
 
 ## Program
 
-Prof. Gwenaël Joret and Prof. Szymon Toruńczyk will each give a lecture series. Daily group exercises and recitations will give participants time to work through the material together.<br>Prof. Toruńczyk’s lecture title and the full abstracts will be announced soon.
-
-### Pathwidth, treewidth, and friends
-
-**Prof. Gwenaël Joret**
-
-How can excluding a tree as a minor help us decompose a graph? The lectures will develop proof techniques through the excluded tree minor theorem, its blow-up version, and the Erdős–Pósa property for tree minors. Participants will also study layered pathwidth and layered treewidth. The final topics connect algebra and graph decompositions through Simon’s factorization forest theorem for semigroups and its applications to graphs of bounded pathwidth, and Colcombet’s theorem and its applications to graphs of bounded treewidth.
+Prof. Gwenaël Joret and Prof. Szymon Toruńczyk will each give a lecture series. Daily group exercises and recitations will give participants time to work through the material together.<br>Titles and abstracts of the lectures are coming soon.
 
 ## Schedule
 
