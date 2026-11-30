@@ -359,6 +359,7 @@ img { max-width: 100%; height: auto; }
 .winter-deadline div { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.15rem 0.75rem; }
 .winter-deadline time { font-size: 1.2rem; font-weight: 800; }
 .winter-deadline a { color: inherit; font-weight: 700; }
+.registration-deadline-date { color: #ad202e; }
 @keyframes winter-deadline-pulse {
   50% { background-color: #ffe090; }
 }

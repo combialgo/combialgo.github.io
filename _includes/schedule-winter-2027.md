@@ -44,10 +44,10 @@
       <tr>
         <td class="xl65">09:30</td>
         <td></td>
-        <td class="schedule-event schedule-event--a" rowspan="4">Gwenaël Joret · {{ lecture }} 2<br><span>({{ hour }})</span></td>
-        <td class="schedule-event schedule-event--a" rowspan="4">Gwenaël Joret · {{ lecture }} 4<br><span>({{ hour }})</span></td>
-        <td class="schedule-event schedule-event--a" rowspan="4">Gwenaël Joret · {{ lecture }} 6<br><span>({{ hour }})</span></td>
-        <td class="schedule-event schedule-event--a" rowspan="4">Gwenaël Joret · {{ lecture }} 8<br><span>({{ hour }})</span></td>
+        <td class="schedule-event schedule-event--a" rowspan="4">Gwenaël Joret<br>{{ lecture }} 2<br><span>({{ hour }})</span></td>
+        <td class="schedule-event schedule-event--a" rowspan="4">Gwenaël Joret<br>{{ lecture }} 4<br><span>({{ hour }})</span></td>
+        <td class="schedule-event schedule-event--a" rowspan="4">Gwenaël Joret<br>{{ lecture }} 6<br><span>({{ hour }})</span></td>
+        <td class="schedule-event schedule-event--a" rowspan="4">Gwenaël Joret<br>{{ lecture }} 8<br><span>({{ hour }})</span></td>
         <td class="xl68">09:30</td>
       </tr>
       <tr>
@@ -73,10 +73,10 @@
       <tr>
         <td class="xl65">10:45</td>
         <td></td>
-        <td class="schedule-event schedule-event--b" rowspan="4">Szymon Toruńczyk · {{ lecture }} 2<br><span>({{ hour }})</span></td>
-        <td class="schedule-event schedule-event--b" rowspan="4">Szymon Toruńczyk · {{ lecture }} 4<br><span>({{ hour }})</span></td>
-        <td class="schedule-event schedule-event--b" rowspan="4">Szymon Toruńczyk · {{ lecture }} 6<br><span>({{ hour }})</span></td>
-        <td class="schedule-event schedule-event--b" rowspan="4">Szymon Toruńczyk · {{ lecture }} 8<br><span>({{ hour }})</span></td>
+        <td class="schedule-event schedule-event--b" rowspan="4">Szymon Toruńczyk<br>{{ lecture }} 2<br><span>({{ hour }})</span></td>
+        <td class="schedule-event schedule-event--b" rowspan="4">Szymon Toruńczyk<br>{{ lecture }} 4<br><span>({{ hour }})</span></td>
+        <td class="schedule-event schedule-event--b" rowspan="4">Szymon Toruńczyk<br>{{ lecture }} 6<br><span>({{ hour }})</span></td>
+        <td class="schedule-event schedule-event--b" rowspan="4">Szymon Toruńczyk<br>{{ lecture }} 8<br><span>({{ hour }})</span></td>
         <td class="xl68">10:45</td>
       </tr>
       <tr>
@@ -133,9 +133,9 @@
       <tr>
         <td class="xl65">13:30</td>
         <td></td>
-        <td class="schedule-event schedule-event--a" rowspan="4">Gwenaël Joret · {{ lecture }} 3<br><span>({{ hour }})</span></td>
-        <td class="schedule-event schedule-event--a" rowspan="4">Gwenaël Joret · {{ lecture }} 5<br><span>({{ hour }})</span></td>
-        <td class="schedule-event schedule-event--a" rowspan="4">Gwenaël Joret · {{ lecture }} 7<br><span>({{ hour }})</span></td>
+        <td class="schedule-event schedule-event--a" rowspan="4">Gwenaël Joret<br>{{ lecture }} 3<br><span>({{ hour }})</span></td>
+        <td class="schedule-event schedule-event--a" rowspan="4">Gwenaël Joret<br>{{ lecture }} 5<br><span>({{ hour }})</span></td>
+        <td class="schedule-event schedule-event--a" rowspan="4">Gwenaël Joret<br>{{ lecture }} 7<br><span>({{ hour }})</span></td>
         <td class="schedule-event schedule-event--recitation" rowspan="4">{{ recitation }}<br><span>({{ hour }})</span></td>
         <td class="xl68">13:30</td>
       </tr>
@@ -151,7 +151,7 @@
       </tr>
       <tr>
         <td class="xl65">14:15</td>
-        <td class="schedule-event schedule-event--a" rowspan="6">Gwenaël Joret · {{ lecture }} 1<br><span>({{ long_hour }})</span></td>
+        <td class="schedule-event schedule-event--a" rowspan="6">Gwenaël Joret<br>{{ lecture }} 1<br><span>({{ long_hour }})</span></td>
         <td class="xl68">14:15</td>
       </tr>
       <tr>
@@ -161,10 +161,10 @@
       </tr>
       <tr>
         <td class="xl65">14:45</td>
-        <td class="schedule-event schedule-event--b" rowspan="4">Szymon Toruńczyk · {{ lecture }} 3<br><span>({{ hour }})</span></td>
-        <td class="schedule-event schedule-event--b" rowspan="4">Szymon Toruńczyk · {{ lecture }} 5<br><span>({{ hour }})</span></td>
-        <td class="schedule-event schedule-event--b" rowspan="4">Szymon Toruńczyk · {{ lecture }} 7<br><span>({{ hour }})</span></td>
-        <td class="schedule-event schedule-event--a" rowspan="4">Gwenaël Joret · {{ lecture }} 9<br><span>({{ hour }})</span></td>
+        <td class="schedule-event schedule-event--b" rowspan="4">Szymon Toruńczyk<br>{{ lecture }} 3<br><span>({{ hour }})</span></td>
+        <td class="schedule-event schedule-event--b" rowspan="4">Szymon Toruńczyk<br>{{ lecture }} 5<br><span>({{ hour }})</span></td>
+        <td class="schedule-event schedule-event--b" rowspan="4">Szymon Toruńczyk<br>{{ lecture }} 7<br><span>({{ hour }})</span></td>
+        <td class="schedule-event schedule-event--a" rowspan="4">Gwenaël Joret<br>{{ lecture }} 9<br><span>({{ hour }})</span></td>
         <td class="xl68">14:45</td>
       </tr>
       <tr>
@@ -186,9 +186,9 @@
       </tr>
       <tr>
         <td class="xl65">16:00</td>
-        <td class="schedule-event schedule-event--b" rowspan="6">Szymon Toruńczyk · {{ lecture }} 1<br><span>({{ long_hour }})</span></td>
+        <td class="schedule-event schedule-event--b" rowspan="6">Szymon Toruńczyk<br>{{ lecture }} 1<br><span>({{ long_hour }})</span></td>
         <td class="schedule-event schedule-event--discussion" colspan="3" rowspan="4">{{ discussion }}<br><span>({{ hour }})</span></td>
-        <td class="schedule-event schedule-event--b" rowspan="4">Szymon Toruńczyk · {{ lecture }} 9<br><span>({{ hour }})</span></td>
+        <td class="schedule-event schedule-event--b" rowspan="4">Szymon Toruńczyk<br>{{ lecture }} 9<br><span>({{ hour }})</span></td>
         <td class="xl68">16:00</td>
       </tr>
       <tr>
@@ -311,40 +311,40 @@
   <section class="schedule-day">
     <h3>{{ weekdays[0] }}</h3>
     <div class="schedule-card schedule-card--welcome"><time>14:00-14:15</time><span>{{ welcome }}</span></div>
-    <div class="schedule-card schedule-card--a"><time>14:15-15:45</time><span>Gwenaël Joret · {{ lecture }} 1</span></div>
-    <div class="schedule-card schedule-card--b"><time>16:00-17:30</time><span>Szymon Toruńczyk · {{ lecture }} 1</span></div>
+    <div class="schedule-card schedule-card--a"><time>14:15-15:45</time><span>Gwenaël Joret<br>{{ lecture }} 1</span></div>
+    <div class="schedule-card schedule-card--b"><time>16:00-17:30</time><span>Szymon Toruńczyk<br>{{ lecture }} 1</span></div>
     <div class="schedule-card schedule-card--break"><time>17:30-18:00</time><span>{{ dorm }}</span></div>
   </section>
 
   <section class="schedule-day">
     <h3>{{ weekdays[1] }}</h3>
-    <div class="schedule-card schedule-card--a"><time>09:30-10:30</time><span>Gwenaël Joret · {{ lecture }} 2</span></div>
-    <div class="schedule-card schedule-card--b"><time>10:45-11:45</time><span>Szymon Toruńczyk · {{ lecture }} 2</span></div>
+    <div class="schedule-card schedule-card--a"><time>09:30-10:30</time><span>Gwenaël Joret<br>{{ lecture }} 2</span></div>
+    <div class="schedule-card schedule-card--b"><time>10:45-11:45</time><span>Szymon Toruńczyk<br>{{ lecture }} 2</span></div>
     <div class="schedule-card schedule-card--break"><time>12:00-13:30</time><span>{{ lunch }}</span></div>
-    <div class="schedule-card schedule-card--a"><time>13:30-14:30</time><span>Gwenaël Joret · {{ lecture }} 3</span></div>
-    <div class="schedule-card schedule-card--b"><time>14:45-15:45</time><span>Szymon Toruńczyk · {{ lecture }} 3</span></div>
+    <div class="schedule-card schedule-card--a"><time>13:30-14:30</time><span>Gwenaël Joret<br>{{ lecture }} 3</span></div>
+    <div class="schedule-card schedule-card--b"><time>14:45-15:45</time><span>Szymon Toruńczyk<br>{{ lecture }} 3</span></div>
     <div class="schedule-card schedule-card--discussion"><time>16:00-17:00</time><span>{{ discussion }}</span></div>
     <div class="schedule-card schedule-card--recitation"><time>17:00-18:00</time><span>{{ recitation }}</span></div>
   </section>
 
   <section class="schedule-day">
     <h3>{{ weekdays[2] }}</h3>
-    <div class="schedule-card schedule-card--a"><time>09:30-10:30</time><span>Gwenaël Joret · {{ lecture }} 4</span></div>
-    <div class="schedule-card schedule-card--b"><time>10:45-11:45</time><span>Szymon Toruńczyk · {{ lecture }} 4</span></div>
+    <div class="schedule-card schedule-card--a"><time>09:30-10:30</time><span>Gwenaël Joret<br>{{ lecture }} 4</span></div>
+    <div class="schedule-card schedule-card--b"><time>10:45-11:45</time><span>Szymon Toruńczyk<br>{{ lecture }} 4</span></div>
     <div class="schedule-card schedule-card--break"><time>12:00-13:30</time><span>{{ lunch }}</span></div>
-    <div class="schedule-card schedule-card--a"><time>13:30-14:30</time><span>Gwenaël Joret · {{ lecture }} 5</span></div>
-    <div class="schedule-card schedule-card--b"><time>14:45-15:45</time><span>Szymon Toruńczyk · {{ lecture }} 5</span></div>
+    <div class="schedule-card schedule-card--a"><time>13:30-14:30</time><span>Gwenaël Joret<br>{{ lecture }} 5</span></div>
+    <div class="schedule-card schedule-card--b"><time>14:45-15:45</time><span>Szymon Toruńczyk<br>{{ lecture }} 5</span></div>
     <div class="schedule-card schedule-card--discussion"><time>16:00-17:00</time><span>{{ discussion }}</span></div>
     <div class="schedule-card schedule-card--recitation"><time>17:00-18:00</time><span>{{ recitation }}</span></div>
   </section>
 
   <section class="schedule-day">
     <h3>{{ weekdays[3] }}</h3>
-    <div class="schedule-card schedule-card--a"><time>09:30-10:30</time><span>Gwenaël Joret · {{ lecture }} 6</span></div>
-    <div class="schedule-card schedule-card--b"><time>10:45-11:45</time><span>Szymon Toruńczyk · {{ lecture }} 6</span></div>
+    <div class="schedule-card schedule-card--a"><time>09:30-10:30</time><span>Gwenaël Joret<br>{{ lecture }} 6</span></div>
+    <div class="schedule-card schedule-card--b"><time>10:45-11:45</time><span>Szymon Toruńczyk<br>{{ lecture }} 6</span></div>
     <div class="schedule-card schedule-card--break"><time>12:00-13:30</time><span>{{ lunch }}</span></div>
-    <div class="schedule-card schedule-card--a"><time>13:30-14:30</time><span>Gwenaël Joret · {{ lecture }} 7</span></div>
-    <div class="schedule-card schedule-card--b"><time>14:45-15:45</time><span>Szymon Toruńczyk · {{ lecture }} 7</span></div>
+    <div class="schedule-card schedule-card--a"><time>13:30-14:30</time><span>Gwenaël Joret<br>{{ lecture }} 7</span></div>
+    <div class="schedule-card schedule-card--b"><time>14:45-15:45</time><span>Szymon Toruńczyk<br>{{ lecture }} 7</span></div>
     <div class="schedule-card schedule-card--discussion"><time>16:00-17:00</time><span>{{ discussion }}</span></div>
     <div class="schedule-card schedule-card--recitation"><time>17:00-18:00</time><span>{{ recitation }}</span></div>
     <div class="schedule-card schedule-card--break"><time>18:00-21:00</time><span>{{ banquet }}</span></div>
@@ -352,11 +352,11 @@
 
   <section class="schedule-day">
     <h3>{{ weekdays[4] }}</h3>
-    <div class="schedule-card schedule-card--a"><time>09:30-10:30</time><span>Gwenaël Joret · {{ lecture }} 8</span></div>
-    <div class="schedule-card schedule-card--b"><time>10:45-11:45</time><span>Szymon Toruńczyk · {{ lecture }} 8</span></div>
+    <div class="schedule-card schedule-card--a"><time>09:30-10:30</time><span>Gwenaël Joret<br>{{ lecture }} 8</span></div>
+    <div class="schedule-card schedule-card--b"><time>10:45-11:45</time><span>Szymon Toruńczyk<br>{{ lecture }} 8</span></div>
     <div class="schedule-card schedule-card--break"><time>12:00-13:30</time><span>{{ lunch }}</span></div>
     <div class="schedule-card schedule-card--recitation"><time>13:30-14:30</time><span>{{ recitation }}</span></div>
-    <div class="schedule-card schedule-card--a"><time>14:45-15:45</time><span>Gwenaël Joret · {{ lecture }} 9</span></div>
-    <div class="schedule-card schedule-card--b"><time>16:00-17:00</time><span>Szymon Toruńczyk · {{ lecture }} 9</span></div>
+    <div class="schedule-card schedule-card--a"><time>14:45-15:45</time><span>Gwenaël Joret<br>{{ lecture }} 9</span></div>
+    <div class="schedule-card schedule-card--b"><time>16:00-17:00</time><span>Szymon Toruńczyk<br>{{ lecture }} 9</span></div>
   </section>
 </div>

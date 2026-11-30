@@ -66,7 +66,7 @@ Gwenaël Joret 교수와 Szymon Toruńczyk 교수가 각각 연속 강의를 진
 
 ## 등록
 
-**참가 등록 마감일** · <time datetime="2027-01-15">2027년 1월 15일</time>
+**참가 등록 마감일** · <time class="registration-deadline-date" datetime="2027-01-15">2027년 1월 15일</time>
 
 [여기에서 등록하세요](https://indico.ibs.re.kr/event/1487/). 신청서는 주최 측에서 검토합니다.
 

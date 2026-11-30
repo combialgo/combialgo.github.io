@@ -66,7 +66,7 @@ The school runs from February 15 - 19, 2027.
 
 ## Registration
 
-**Registration deadline** · <time datetime="2027-01-15">January 15, 2027</time>
+**Registration deadline** · <time class="registration-deadline-date" datetime="2027-01-15">January 15, 2027</time>
 
 [Register here](https://indico.ibs.re.kr/event/1487/). The organizers review applications.
 
