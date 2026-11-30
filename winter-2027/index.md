@@ -38,7 +38,7 @@ school_label: 겨울학교
       <h3><a href="https://gjoret.be/">Gwenaël Joret</a></h3>
       <p>Université libre de Bruxelles</p>
     </div>
-    <p class="speaker-card__bio">Gwenaël Joret는 브뤼셀 자유 대학교(ULB) 컴퓨터과학과 교수로, 특정 마이너를 배제할 때 그래프의 구조가 어떻게 달라지는지 경로 너비(pathwidth)와 트리 너비(treewidth)를 중심으로 연구합니다. Vida Dujmović, Piotr Micek, Pat Morin과 함께 트리 마이너에 대한 에르되시–포셔(Erdős–Pósa) 성질의 최적 상한을 증명했습니다. 꼭짓점이 <i>t</i>개인 고정된 트리의 마이너 모델을 서로 꼭짓점이 겹치지 않게 최대 <i>k</i>개까지 찾을 수 있다면, 꼭짓점을 <i>tk</i>개 이하로 제거해 그 트리의 모든 마이너 모델을 없앨 수 있습니다. <a href="https://arxiv.org/abs/2403.06370">트리 마이너 논문</a></p>
+    <p class="speaker-card__bio">Gwenaël Joret는 브뤼셀 자유 대학교(ULB) 컴퓨터과학과 교수로, 특정 마이너를 배제할 때 그래프의 구조가 어떻게 달라지는지 경로 너비(pathwidth)와 트리 너비(treewidth)를 중심으로 연구합니다. 공동 연구자들과 함께 트리 마이너에 대한 에르되시–포셔(Erdős–Pósa) 성질의 최적 상한을 증명했습니다. 꼭짓점이 <i>t</i>개인 고정된 트리의 마이너 모델을 서로 꼭짓점이 겹치지 않게 최대 <i>k</i>개까지 찾을 수 있다면, 꼭짓점을 <i>tk</i>개 이하로 제거해 그 트리의 모든 마이너 모델을 없앨 수 있습니다. <a href="https://arxiv.org/abs/2403.06370">트리 마이너 논문</a></p>
   </div>
   <div class="speaker-card speaker-card--photo speaker-card--bio">
     <img src="/assets/szymon-torunczyk.webp" alt="Szymon Toruńczyk" class="speaker-card__photo" />
@@ -46,7 +46,7 @@ school_label: 겨울학교
       <h3><a href="https://www.mimuw.edu.pl/~szymtor/">Szymon Toruńczyk</a></h3>
       <p>University of Warsaw</p>
     </div>
-    <p class="speaker-card__bio">Szymon Toruńczyk는 바르샤바 대학교 부교수로, 그래프 알고리즘, 유한 모델 이론, 데이터베이스 이론을 연구합니다. 추격 게임을 통해 그래프의 구조를 측정하는 개념인 플립 너비(flip-width)를 도입했으며, 유럽연구위원회(ERC)가 지원하는 BUKA 프로젝트를 이끌고 있습니다. 2026년 11월에는 Jan Dreier, Nikolas Mählmann과 함께 모든 단항 종속 그래프 클래스(monadically dependent graph classes)에서 일차 논리 모델 검사가 고정 매개변수 알고리즘으로 가능함을 증명해 알고리즘 모델 이론의 미해결 문제를 해결했습니다. <a href="https://arxiv.org/abs/2611.08143">모델 검사 논문</a> · <a href="https://arxiv.org/abs/2302.00352">플립 너비 논문</a> · <a href="https://sites.google.com/view/buka-project/home">BUKA 프로젝트</a></p>
+    <p class="speaker-card__bio">Szymon Toruńczyk는 바르샤바 대학교 부교수로, 그래프 알고리즘, 유한 모델 이론, 데이터베이스 이론을 연구합니다. 추격 게임을 통해 그래프의 구조를 측정하는 개념인 플립 너비(flip-width)를 도입했으며, 유럽연구위원회(ERC)가 지원하는 BUKA 프로젝트를 이끌고 있습니다. 2026년 11월에는 공동 연구자들과 함께 모든 단항 종속 그래프 클래스(monadically dependent graph classes)에서 일차 논리 모델 검사가 고정 매개변수 알고리즘으로 가능함을 증명해 알고리즘 모델 이론의 미해결 문제를 해결했습니다. <a href="https://arxiv.org/abs/2611.08143">모델 검사 논문</a> · <a href="https://arxiv.org/abs/2302.00352">플립 너비 논문</a> · <a href="https://sites.google.com/view/buka-project/home">BUKA 프로젝트</a></p>
   </div>
 </div>
 
