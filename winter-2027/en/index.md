@@ -54,11 +54,11 @@ school_label: winter school
 
 ## Program
 
-Prof. Gwenaël Joret and Prof. Szymon Toruńczyk will each give a lecture series. Daily group exercises and recitations will give participants time to work through the material together. Lecture titles and abstracts will be announced later.
+Prof. Gwenaël Joret and Prof. Szymon Toruńczyk will each give a lecture series. Daily group exercises and recitations will give participants time to work through the material together. Lecture titles and abstracts will be announced soon.
 
 ## Schedule
 
-The school runs from Monday, February 15 through Friday, February 19, 2027.
+The school runs from February 15 - 19, 2027.
 
 **Provisional timetable · Korea Standard Time (KST)**
 
