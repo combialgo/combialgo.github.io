@@ -1,7 +1,7 @@
 {%- if include.lang == "en" -%}
   {%- assign weekdays = "Monday, Feb 15|Tuesday, Feb 16|Wednesday, Feb 17|Thursday, Feb 18|Friday, Feb 19" | split: "|" -%}
   {%- assign welcome = "Welcome" -%}
-  {%- assign lunch = "Lunch" -%}
+  {%- assign lunch = "Lunch (on your own)" -%}
   {%- assign discussion = "Group discussion" -%}
   {%- assign recitation = "Recitation" -%}
   {%- assign dorm = "Dorm check-in" -%}
@@ -13,7 +13,7 @@
 {%- else -%}
   {%- assign weekdays = "2월 15일 월요일|2월 16일 화요일|2월 17일 수요일|2월 18일 목요일|2월 19일 금요일" | split: "|" -%}
   {%- assign welcome = "개회" -%}
-  {%- assign lunch = "점심" -%}
+  {%- assign lunch = "점심 (개별 식사)" -%}
   {%- assign discussion = "조별 토론" -%}
   {%- assign recitation = "문제풀이" -%}
   {%- assign dorm = "기숙사 입실" -%}
