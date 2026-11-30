@@ -38,7 +38,7 @@ school_label: winter school
       <h3><a href="https://gjoret.be/">Gwenaël Joret</a></h3>
       <p>Université libre de Bruxelles</p>
     </div>
-    <p class="speaker-card__bio">Gwenaël Joret is a professor of computer science at the Université libre de Bruxelles. He studies graph structure, graph coloring, and the dimension of partially ordered sets. With his coauthors, he settled a conjecture from 2002 by showing that 768 colors suffice to color any planar graph so that no path repeats the same sequence of colors twice in a row. <a href="https://arxiv.org/abs/1904.05269">Paper on nonrepetitive coloring</a></p>
+    <p class="speaker-card__bio">Gwenaël Joret is a professor of computer science at the Université libre de Bruxelles. He studies how excluding a minor shapes the structure of a graph, with a particular interest in pathwidth and treewidth. With Vida Dujmović, Piotr Micek, and Pat Morin, he proved a sharp Erdős–Pósa bound for tree minors. Their theorem shows that if a graph contains at most <i>k</i> vertex-disjoint models of a fixed <i>t</i>-vertex tree, deleting at most <i>tk</i> vertices suffices to destroy every model of that tree. <a href="https://arxiv.org/abs/2403.06370">Paper on tree minors</a></p>
   </div>
   <div class="speaker-card speaker-card--photo speaker-card--bio">
     <img src="/assets/szymon-torunczyk.webp" alt="Szymon Toruńczyk" class="speaker-card__photo" />
@@ -46,7 +46,7 @@ school_label: winter school
       <h3><a href="https://www.mimuw.edu.pl/~szymtor/">Szymon Toruńczyk</a></h3>
       <p>University of Warsaw</p>
     </div>
-    <p class="speaker-card__bio">Szymon Toruńczyk is an associate professor at the University of Warsaw. His research spans graph algorithms, finite model theory, and database theory. He introduced flip-width, a measure of graph structure defined by a pursuit game. He also leads the ERC-funded BUKA project, which investigates when algorithms can efficiently test graph properties expressed in first-order logic. <a href="https://arxiv.org/abs/2302.00352">Flip-width paper</a> · <a href="https://sites.google.com/view/buka-project/home">BUKA project</a></p>
+    <p class="speaker-card__bio">Szymon Toruńczyk is an associate professor at the University of Warsaw. His research spans graph algorithms, finite model theory, and database theory. He introduced flip-width, a measure of graph structure defined by a pursuit game, and leads the ERC-funded BUKA project. In November 2026, he and his coauthors Jan Dreier and Nikolas Mählmann resolved an open problem in algorithmic model theory by proving that first-order model checking is fixed-parameter tractable on every monadically dependent graph class. <a href="https://arxiv.org/abs/2611.08143">Model-checking paper</a> · <a href="https://arxiv.org/abs/2302.00352">Flip-width paper</a> · <a href="https://sites.google.com/view/buka-project/home">BUKA project</a></p>
   </div>
 </div>
 
@@ -54,7 +54,13 @@ school_label: winter school
 
 ## Program
 
-Prof. Gwenaël Joret and Prof. Szymon Toruńczyk will each give a lecture series. Daily group exercises and recitations will give participants time to work through the material together.<br>Lecture titles and abstracts will be announced soon.
+Prof. Gwenaël Joret and Prof. Szymon Toruńczyk will each give a lecture series. Daily group exercises and recitations will give participants time to work through the material together.<br>Prof. Toruńczyk’s lecture title and the full abstracts will be announced soon.
+
+### Pathwidth, treewidth, and friends
+
+**Prof. Gwenaël Joret**
+
+How can excluding a tree as a minor help us decompose a graph? The lectures will develop proof techniques through the excluded tree minor theorem, its blow-up version, and the Erdős–Pósa property for tree minors. Participants will also study layered pathwidth and layered treewidth. The final topics connect algebra and graph decompositions through Simon’s factorization forest theorem for semigroups and its applications to graphs of bounded pathwidth, and Colcombet’s theorem and its applications to graphs of bounded treewidth.
 
 ## Schedule
 
