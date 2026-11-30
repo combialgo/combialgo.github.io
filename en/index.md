@@ -13,6 +13,19 @@ description: "Browse the 2024, 2025, 2026, and 2027 summer school pages."
   <div class="year-cards year-cards--featured">
     <article class="year-card year-card--featured">
       <p class="year-card__badge">Upcoming</p>
+      <h2>Winter 2027</h2>
+      <p class="year-card__subtitle">KAIST, Daejeon</p>
+      <dl class="year-card__meta">
+        <dt>Date</dt>
+        <dd>February 15–19, 2027</dd>
+        <dt>Speakers</dt>
+        <dd>Gwenaël Joret (Université libre de Bruxelles), Szymon Toruńczyk (University of Warsaw)</dd>
+      </dl>
+      <p><a class="year-card__link" href="/winter-2027/en/">Open Winter 2027 page</a></p>
+    </article>
+
+    <article class="year-card year-card--featured">
+      <p class="year-card__badge">Upcoming</p>
       <h2>2027</h2>
       <p class="year-card__subtitle">Seoul</p>
       <dl class="year-card__meta">
@@ -23,19 +36,6 @@ description: "Browse the 2024, 2025, 2026, and 2027 summer school pages."
       </dl>
       <p>The dates and speakers for the 2027 Summer School on Combinatorics and Algorithms in Seoul are confirmed. The venue and registration details will be announced later.</p>
       <p><a class="year-card__link" href="/2027/en/">Open 2027 page</a></p>
-    </article>
-
-    <article class="year-card year-card--featured">
-      <p class="year-card__badge">Upcoming</p>
-      <h2>Winter 2027</h2>
-      <p class="year-card__subtitle">KAIST, Daejeon</p>
-      <dl class="year-card__meta">
-        <dt>Date</dt>
-        <dd>February 15–19, 2027</dd>
-        <dt>Speakers</dt>
-        <dd>Gwenaël Joret (Université libre de Bruxelles), Szymon Toruńczyk (University of Warsaw)</dd>
-      </dl>
-      <p><a class="year-card__link" href="/winter-2027/en/">Open Winter 2027 page</a></p>
     </article>
   </div>
 

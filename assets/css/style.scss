@@ -340,6 +340,29 @@ img { max-width: 100%; height: auto; }
 }
 
 
+.winter-deadline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  margin: 0.5rem 0 1rem;
+  padding: 0.85rem 1.25rem;
+  color: #342500;
+  background: #fff2c4;
+  border: 1px solid #dfbf65;
+  border-left: 5px solid #b77600;
+  border-radius: var(--radius-md);
+  animation: winter-deadline-pulse 1.7s ease-in-out 2;
+}
+
+.winter-deadline div { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.15rem 0.75rem; }
+.winter-deadline time { font-size: 1.2rem; font-weight: 800; }
+.winter-deadline a { color: inherit; font-weight: 700; }
+@keyframes winter-deadline-pulse {
+  50% { background-color: #ffe090; }
+}
+
 .year-hero--winter {
   background:
     linear-gradient(90deg, rgba(11, 32, 56, 0.9), rgba(11, 32, 56, 0.6) 50%, transparent 86%),

@@ -22,6 +22,11 @@ school_label: winter school
   </div>
 </div>
 
+<aside class="winter-deadline" aria-label="Registration deadline">
+  <div><strong>Registration deadline</strong> <time datetime="2027-01-15">January 15, 2027</time></div>
+  <a href="https://indico.ibs.re.kr/event/1487/">Register on Indico</a>
+</aside>
+
 <p class="year-page-intro">The 2027 Winter School on Combinatorics and Algorithms brings students and early-career researchers to KAIST to study topics in discrete mathematics and theoretical computer science that are seldom covered in regular university courses.</p>
 
 ## Speakers
@@ -38,36 +43,40 @@ school_label: winter school
   <div class="speaker-card speaker-card--photo speaker-card--bio">
     <img src="/assets/szymon-torunczyk.webp" alt="Szymon Toruńczyk" class="speaker-card__photo" />
     <div class="speaker-card__info">
-      <h3><a href="https://mimuw.edu.pl/en/employees/2213/">Szymon Toruńczyk</a></h3>
+      <h3><a href="https://www.mimuw.edu.pl/~szymtor/">Szymon Toruńczyk</a></h3>
       <p>University of Warsaw</p>
     </div>
     <p class="speaker-card__bio">Toruńczyk is an associate professor at the Institute of Informatics. Working at the intersection of logic and graph algorithms, he studies which properties of a graph allow questions about it to be answered efficiently.</p>
   </div>
 </div>
 
-<p><small>Portraits from <a href="https://gjoret.be/">Gwenaël Joret’s homepage</a> and <a href="https://en.uw.edu.pl/logical-structure-of-graphs/">Mirosław Kaźmierczak / University of Warsaw</a>.</small></p>
+<p><small>Portraits from <a href="https://gjoret.be/">Gwenaël Joret’s homepage</a> and <a href="https://www.mimuw.edu.pl/~szymtor/">Szymon Toruńczyk’s homepage</a>.</small></p>
 
 ## Program
 
-Gwenaël Joret and Szymon Toruńczyk will each give a lecture series. Daily group exercises and recitations will give participants time to work through the material together. Lecture titles and abstracts will be announced.
+Prof. Gwenaël Joret and Prof. Szymon Toruńczyk will each give a lecture series. Daily group exercises and recitations will give participants time to work through the material together. Lecture titles and abstracts will be announced later.
 
 ## Schedule
 
-The school runs from Monday, February 15 through Friday, February 19. The daily timetable will be announced.
+The school runs from Monday, February 15 through Friday, February 19, 2027.
+
+**Provisional timetable · Korea Standard Time (KST)**
+
+{% include schedule-winter-2027.md lang="en" %}
 
 ## Registration
 
 **Registration deadline** · <time datetime="2027-01-15">January 15, 2027</time>
 
-[Apply through IBS Indico](https://indico.ibs.re.kr/event/1487/). The organizers review applications. Accommodation support is available for a limited number of participants.
+[Register here](https://indico.ibs.re.kr/event/1487/). The organizers review applications. Accommodation support is available for a limited number of participants.
 
-## Chairpersons
+## Organizers
 
-- Eunjung Kim
-- Jungho Ahn
-- O-joung Kwon
-- Roohani Sharma
-- Sebastian Wiederrecht
+- [Eunjung Kim](https://ssimplexity.github.io/) (KAIST School of Computing and IBS Discrete Mathematics Group) · [eunjung.kim@kaist.ac.kr](mailto:eunjung.kim@kaist.ac.kr)
+- [Jungho Ahn](https://www.junghoahn.com/) (Department of Computer Engineering, Inha University) · [junghoahn@inha.ac.kr](mailto:junghoahn@inha.ac.kr)
+- [O-joung Kwon](https://ojkwon.com/index.html) (Department of Mathematics, Hanyang University and IBS Discrete Mathematics Group) · [ojoungkwon@hanyang.ac.kr](mailto:ojoungkwon@hanyang.ac.kr)
+- [Roohani Sharma](https://dimag.ibs.re.kr/members/) (IBS Discrete Mathematics Group) · [roohani@ibs.re.kr](mailto:roohani@ibs.re.kr)
+- [Sebastian Wiederrecht](https://pure.kaist.ac.kr/en/persons/sebastian-wiederrecht/) (KAIST School of Computing) · [wiederrecht@kaist.ac.kr](mailto:wiederrecht@kaist.ac.kr)
 
 ## Local Information
 
@@ -75,6 +84,6 @@ The school runs from Monday, February 15 through Friday, February 19. The daily 
 
 KAIST, 291 Daehak-ro, Yuseong-gu, Daejeon, South Korea.
 
-The lecture hall, rooms for group exercises, and on-site check-in details will be announced.
+The lecture hall, rooms for group exercises, and on-site check-in details will be announced later.
 
 {% include other-years.html exclude="winter-2027" lang="en" %}
