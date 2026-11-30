@@ -111,6 +111,6 @@ The school runs from February 15 - 19, 2027.
 - **Date and time**: TBA
 - **Venue**: TBA
 
-{% include other-years.html exclude="winter-2027" lang="en" %}
+{% include other-years.html exclude="winter-2027,2027" lang="en" %}
 
 {% include logo.html institutions="dimag,hanyang,inha,kaist" %}

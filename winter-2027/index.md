@@ -111,6 +111,6 @@ Gwenaël Joret 교수와 Szymon Toruńczyk 교수가 각각 연속 강의를 진
 - **일시**: 추후 공지
 - **장소**: 추후 공지
 
-{% include other-years.html exclude="winter-2027" %}
+{% include other-years.html exclude="winter-2027,2027" %}
 
 {% include logo.html institutions="dimag,hanyang,inha,kaist" %}
