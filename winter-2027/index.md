@@ -38,7 +38,7 @@ school_label: 겨울학교
       <h3><a href="https://gjoret.be/">Gwenaël Joret</a></h3>
       <p>Université libre de Bruxelles</p>
     </div>
-    <p class="speaker-card__bio">Gwenaël Joret는 컴퓨터과학 교수로, 그래프와 부분순서집합을 연구합니다. 그래프의 구조가 색칠에 어떤 영향을 주는지, 주어진 부분순서를 나타내려면 몇 개의 선형순서가 필요한지 탐구합니다.</p>
+    <p class="speaker-card__bio">Gwenaël Joret는 브뤼셀 자유 대학교(ULB) 컴퓨터과학과 교수로, 그래프의 구조와 색칠, 부분순서집합의 차원을 연구합니다. 공동 연구진과 함께 모든 평면 그래프의 꼭짓점을 768개 이하의 색으로 칠해 어느 경로에서도 같은 색 배열이 두 번 연속 나타나지 않게 할 수 있음을 증명했습니다. 이로써 2002년에 제기된 추측을 해결했습니다. <a href="https://arxiv.org/abs/1904.05269">비반복 색칠 논문</a></p>
   </div>
   <div class="speaker-card speaker-card--photo speaker-card--bio">
     <img src="/assets/szymon-torunczyk.webp" alt="Szymon Toruńczyk" class="speaker-card__photo" />
@@ -46,7 +46,7 @@ school_label: 겨울학교
       <h3><a href="https://www.mimuw.edu.pl/~szymtor/">Szymon Toruńczyk</a></h3>
       <p>University of Warsaw</p>
     </div>
-    <p class="speaker-card__bio">Szymon Toruńczyk는 바르샤바 대학교 정보학연구소의 부교수입니다. 논리학과 그래프 알고리즘을 접목해, 그래프가 어떤 구조를 가질 때 그에 관한 질의에 효율적으로 답할 수 있는지 연구합니다.</p>
+    <p class="speaker-card__bio">Szymon Toruńczyk는 바르샤바 대학교 부교수로, 그래프 알고리즘, 유한 모델 이론, 데이터베이스 이론을 연구합니다. 추격 게임을 통해 그래프의 구조를 측정하는 개념인 플립 너비(flip-width)를 도입했습니다. 유럽연구위원회(ERC)의 지원을 받는 BUKA 프로젝트를 이끌며, 일차 논리로 표현한 그래프의 성질을 어떤 조건에서 효율적으로 판정할 수 있는지 연구합니다. <a href="https://arxiv.org/abs/2302.00352">플립 너비 논문</a> · <a href="https://sites.google.com/view/buka-project/home">BUKA 프로젝트</a></p>
   </div>
 </div>
 
@@ -54,7 +54,7 @@ school_label: 겨울학교
 
 ## 프로그램
 
-Gwenaël Joret 교수와 Szymon Toruńczyk 교수가 각각 연속 강의를 진행합니다. 매일 조별 연습과 문제풀이 시간을 통해 강의 내용을 함께 살펴봅니다. 강의 제목과 초록은 곧 공지합니다.
+Gwenaël Joret 교수와 Szymon Toruńczyk 교수가 각각 연속 강의를 진행합니다. 매일 조별 연습과 문제풀이 시간을 통해 강의 내용을 함께 살펴봅니다.<br>강의 제목과 초록은 곧 공지합니다.
 
 ## 일정
 

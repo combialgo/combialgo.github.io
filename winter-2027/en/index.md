@@ -38,7 +38,7 @@ school_label: winter school
       <h3><a href="https://gjoret.be/">Gwenaël Joret</a></h3>
       <p>Université libre de Bruxelles</p>
     </div>
-    <p class="speaker-card__bio">Joret is a professor of computer science who studies graphs and partially ordered sets. His research asks how a graph’s structure affects its colorings and how many linear orders are needed to describe a partial order.</p>
+    <p class="speaker-card__bio">Gwenaël Joret is a professor of computer science at the Université libre de Bruxelles. He studies graph structure, graph coloring, and the dimension of partially ordered sets. With his coauthors, he settled a conjecture from 2002 by showing that 768 colors suffice to color any planar graph so that no path repeats the same sequence of colors twice in a row. <a href="https://arxiv.org/abs/1904.05269">Paper on nonrepetitive coloring</a></p>
   </div>
   <div class="speaker-card speaker-card--photo speaker-card--bio">
     <img src="/assets/szymon-torunczyk.webp" alt="Szymon Toruńczyk" class="speaker-card__photo" />
@@ -46,7 +46,7 @@ school_label: winter school
       <h3><a href="https://www.mimuw.edu.pl/~szymtor/">Szymon Toruńczyk</a></h3>
       <p>University of Warsaw</p>
     </div>
-    <p class="speaker-card__bio">Toruńczyk is an associate professor at the Institute of Informatics. Working at the intersection of logic and graph algorithms, he studies which properties of a graph allow questions about it to be answered efficiently.</p>
+    <p class="speaker-card__bio">Szymon Toruńczyk is an associate professor at the University of Warsaw. His research spans graph algorithms, finite model theory, and database theory. He introduced flip-width, a measure of graph structure defined by a pursuit game. He also leads the ERC-funded BUKA project, which investigates when algorithms can efficiently test graph properties expressed in first-order logic. <a href="https://arxiv.org/abs/2302.00352">Flip-width paper</a> · <a href="https://sites.google.com/view/buka-project/home">BUKA project</a></p>
   </div>
 </div>
 
@@ -54,7 +54,7 @@ school_label: winter school
 
 ## Program
 
-Prof. Gwenaël Joret and Prof. Szymon Toruńczyk will each give a lecture series. Daily group exercises and recitations will give participants time to work through the material together. Lecture titles and abstracts will be announced soon.
+Prof. Gwenaël Joret and Prof. Szymon Toruńczyk will each give a lecture series. Daily group exercises and recitations will give participants time to work through the material together.<br>Lecture titles and abstracts will be announced soon.
 
 ## Schedule
 
