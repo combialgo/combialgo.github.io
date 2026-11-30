@@ -24,7 +24,7 @@ school_label: 겨울학교
 
 <aside class="winter-deadline" aria-label="참가 등록 마감일">
   <div><strong>참가 등록 마감일</strong> <time datetime="2027-01-15">2027년 1월 15일</time></div>
-  <a href="https://indico.ibs.re.kr/event/1487/">Indico에서 참가 신청</a>
+  <a href="https://indico.ibs.re.kr/event/1487/">IBS Indico에서 참가 신청</a>
 </aside>
 
 <p class="year-page-intro">2027 조합론 및 알고리듬 겨울학교가 대전 KAIST에서 열립니다. 학생과 신진 연구자를 대상으로, 정규 대학 강의에서 접하기 어려운 이산수학과 이론 컴퓨터 과학의 주제를 다룹니다.</p>
@@ -109,3 +109,5 @@ Gwenaël Joret 교수와 Szymon Toruńczyk 교수가 각각 연속 강의를 진
 - **장소**: 추후 공지
 
 {% include other-years.html exclude="winter-2027" %}
+
+{% include logo.html institutions="dimag,hanyang,inha,kaist" %}

@@ -1,8 +1,16 @@
-<div id="logo">
-<img src="https://dimag.ibs.re.kr/cms/wp-content/uploads/2019/07/dimag-lg-768x182.png" id="dimag" alt="IBS Discrete Mathematics Group"/>
-<img src="/assets/postech.jpg" id="postech" alt="POSTECH"/>
-<img src="/assets/kaist.gif" id="kaist" alt="KAIST"/>
+{% assign institutions = include.institutions | default: "dimag,postech,kaist" %}
 {% if include.inha %}
-<img src="/assets/inha.png" id="inha" alt="Inha University"/>
+  {% assign institutions = institutions | append: ",inha" %}
 {% endif %}
+{% assign institutions = institutions | split: "," %}
+<div id="logo">
+{% for institution in institutions %}
+  {% case institution %}
+  {% when "dimag" %}<img src="/assets/dimag.png" id="dimag" alt="IBS Discrete Mathematics Group"/>
+  {% when "hanyang" %}<img src="/assets/hanyang.png" id="hanyang" alt="Hanyang University"/>
+  {% when "inha" %}<img src="/assets/inha.png" id="inha" alt="Inha University"/>
+  {% when "kaist" %}<img src="/assets/kaist.gif" id="kaist" alt="KAIST"/>
+  {% when "postech" %}<img src="/assets/postech.jpg" id="postech" alt="POSTECH"/>
+  {% endcase %}
+{% endfor %}
 </div>

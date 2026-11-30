@@ -24,7 +24,7 @@ school_label: winter school
 
 <aside class="winter-deadline" aria-label="Registration deadline">
   <div><strong>Registration deadline</strong> <time datetime="2027-01-15">January 15, 2027</time></div>
-  <a href="https://indico.ibs.re.kr/event/1487/">Register on Indico</a>
+  <a href="https://indico.ibs.re.kr/event/1487/">Register on IBS Indico</a>
 </aside>
 
 <p class="year-page-intro">The 2027 Winter School on Combinatorics and Algorithms brings students and early-career researchers to KAIST to study topics in discrete mathematics and theoretical computer science that are seldom covered in regular university courses.</p>
@@ -109,3 +109,5 @@ The school runs from February 15 - 19, 2027.
 - **Venue**: TBA
 
 {% include other-years.html exclude="winter-2027" lang="en" %}
+
+{% include logo.html institutions="dimag,hanyang,inha,kaist" %}
