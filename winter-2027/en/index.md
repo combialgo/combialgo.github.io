@@ -68,15 +68,21 @@ The school runs from Monday, February 15 through Friday, February 19, 2027.
 
 **Registration deadline** · <time datetime="2027-01-15">January 15, 2027</time>
 
-[Register here](https://indico.ibs.re.kr/event/1487/). The organizers review applications. Accommodation support is available for a limited number of participants.
+[Register here](https://indico.ibs.re.kr/event/1487/). The organizers review applications.
+
+- **Accommodation support.** If you need a place to stay, select the accommodation option when you register. KAIST dormitory rooms are shared by two or three people and are assigned on a first-come, first-served basis.
 
 ## Organizers
 
-- [Eunjung Kim](https://ssimplexity.github.io/) (KAIST School of Computing and IBS Discrete Mathematics Group) · [eunjung.kim@kaist.ac.kr](mailto:eunjung.kim@kaist.ac.kr)
-- [Jungho Ahn](https://www.junghoahn.com/) (Department of Computer Engineering, Inha University) · [junghoahn@inha.ac.kr](mailto:junghoahn@inha.ac.kr)
-- [O-joung Kwon](https://ojkwon.com/index.html) (Department of Mathematics, Hanyang University and IBS Discrete Mathematics Group) · [ojoungkwon@hanyang.ac.kr](mailto:ojoungkwon@hanyang.ac.kr)
-- [Roohani Sharma](https://dimag.ibs.re.kr/members/) (IBS Discrete Mathematics Group) · [roohani@ibs.re.kr](mailto:roohani@ibs.re.kr)
-- [Sebastian Wiederrecht](https://pure.kaist.ac.kr/en/persons/sebastian-wiederrecht/) (KAIST School of Computing) · [wiederrecht@kaist.ac.kr](mailto:wiederrecht@kaist.ac.kr)
+- [Jungho Ahn](https://www.junghoahn.com/) (Department of Computer Engineering, Inha University)
+- [Eunjung Kim](https://ssimplexity.github.io/) (KAIST School of Computing / IBS Discrete Mathematics Group)
+- [O-joung Kwon](https://ojkwon.com/index.html) (Department of Mathematics, Hanyang University / IBS Discrete Mathematics Group)
+- [Roohani Sharma](https://sites.google.com/view/roohanisharma/home) (IBS Discrete Mathematics Group)
+- [Sebastian Wiederrecht](https://www.wiederrecht.com/) (KAIST School of Computing)
+
+**Organizer emails**
+
+[junghoahn@inha.ac.kr](mailto:junghoahn@inha.ac.kr), [eunjung.kim@kaist.ac.kr](mailto:eunjung.kim@kaist.ac.kr), [ojoungkwon@hanyang.ac.kr](mailto:ojoungkwon@hanyang.ac.kr), [roohani@ibs.re.kr](mailto:roohani@ibs.re.kr), [wiederrecht@kaist.ac.kr](mailto:wiederrecht@kaist.ac.kr)
 
 ## Local Information
 

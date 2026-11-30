@@ -68,15 +68,21 @@ Gwenaël Joret 교수와 Szymon Toruńczyk 교수가 각각 연속 강의를 진
 
 **참가 등록 마감일** · <time datetime="2027-01-15">2027년 1월 15일</time>
 
-[여기에서 등록하세요](https://indico.ibs.re.kr/event/1487/). 신청서는 주최 측에서 검토합니다. 숙박 지원 인원은 한정되어 있습니다.
+[여기에서 등록하세요](https://indico.ibs.re.kr/event/1487/). 신청서는 주최 측에서 검토합니다.
+
+- **숙박 지원.** 숙소가 필요한 분은 참가 등록 시 숙박 지원 항목을 선택해 주세요. KAIST 기숙사의 2인실 또는 3인실을 선착순으로 배정합니다.
 
 ## 조직위원
 
-- [Eunjung Kim](https://ssimplexity.github.io/) (KAIST 전산학부 · IBS 이산수학그룹) · [eunjung.kim@kaist.ac.kr](mailto:eunjung.kim@kaist.ac.kr)
-- [Jungho Ahn](https://www.junghoahn.com/) (인하대학교 컴퓨터공학과) · [junghoahn@inha.ac.kr](mailto:junghoahn@inha.ac.kr)
-- [O-joung Kwon](https://ojkwon.com/index.html) (한양대학교 수학과 · IBS 이산수학그룹) · [ojoungkwon@hanyang.ac.kr](mailto:ojoungkwon@hanyang.ac.kr)
-- [Roohani Sharma](https://dimag.ibs.re.kr/members/) (IBS 이산수학그룹) · [roohani@ibs.re.kr](mailto:roohani@ibs.re.kr)
-- [Sebastian Wiederrecht](https://pure.kaist.ac.kr/en/persons/sebastian-wiederrecht/) (KAIST 전산학부) · [wiederrecht@kaist.ac.kr](mailto:wiederrecht@kaist.ac.kr)
+- [Jungho Ahn](https://www.junghoahn.com/) (인하대학교 컴퓨터공학과)
+- [Eunjung Kim](https://ssimplexity.github.io/) (KAIST 전산학부 / IBS 이산수학그룹)
+- [O-joung Kwon](https://ojkwon.com/index.html) (한양대학교 수학과 / IBS 이산수학그룹)
+- [Roohani Sharma](https://sites.google.com/view/roohanisharma/home) (IBS 이산수학그룹)
+- [Sebastian Wiederrecht](https://www.wiederrecht.com/) (KAIST 전산학부)
+
+**조직위원 이메일**
+
+[junghoahn@inha.ac.kr](mailto:junghoahn@inha.ac.kr), [eunjung.kim@kaist.ac.kr](mailto:eunjung.kim@kaist.ac.kr), [ojoungkwon@hanyang.ac.kr](mailto:ojoungkwon@hanyang.ac.kr), [roohani@ibs.re.kr](mailto:roohani@ibs.re.kr), [wiederrecht@kaist.ac.kr](mailto:wiederrecht@kaist.ac.kr)
 
 ## 행사 안내
 
