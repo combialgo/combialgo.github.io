@@ -146,7 +146,7 @@
       </tr>
       <tr>
         <td class="xl65">14:00</td>
-        <td class="schedule-event schedule-event--welcome">{{ welcome }}</td>
+        <td class="schedule-event schedule-event--welcome winter-welcome">{{ welcome }}</td>
         <td class="xl68">14:00</td>
       </tr>
       <tr>
@@ -310,7 +310,7 @@
 <div class="schedule-mobile" aria-label="{{ week_label }}">
   <section class="schedule-day">
     <h3>{{ weekdays[0] }}</h3>
-    <div class="schedule-card schedule-card--welcome"><time>14:00-14:15</time><span>{{ welcome }}</span></div>
+    <div class="schedule-card schedule-card--welcome winter-welcome"><time>14:00-14:15</time><span>{{ welcome }}</span></div>
     <div class="schedule-card schedule-card--a"><time>14:15-15:45</time><span>Gwenaël Joret<br>{{ lecture }} 1</span></div>
     <div class="schedule-card schedule-card--b"><time>16:00-17:30</time><span>Szymon Toruńczyk<br>{{ lecture }} 1</span></div>
     <div class="schedule-card schedule-card--break"><time>17:30-18:00</time><span>{{ dorm }}</span></div>

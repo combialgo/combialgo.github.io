@@ -22,9 +22,9 @@ school_label: winter school
   </div>
 </div>
 
-<aside class="winter-deadline" aria-label="Registration deadline">
-  <div><strong>Registration deadline</strong> <time datetime="2027-01-15">January 15, 2027</time></div>
-  <a href="https://indico.ibs.re.kr/event/1487/">Register on IBS Indico</a>
+<aside class="event-info winter-deadline" aria-label="Registration deadline">
+  <div class="event-info__item"><span class="event-info__label">Registration deadline</span> <time datetime="2027-01-15">January 15, 2027</time></div>
+  <a class="event-info__item" href="https://indico.ibs.re.kr/event/1487/">Register on IBS Indico</a>
 </aside>
 
 <p class="year-page-intro">The 2027 Winter School on Combinatorics and Algorithms brings students and early-career researchers to KAIST to study topics in discrete mathematics and theoretical computer science that are seldom covered in regular university courses.</p>
@@ -32,23 +32,25 @@ school_label: winter school
 ## Speakers
 
 <div class="speaker-cards speaker-cards--photo">
-  <div class="speaker-card speaker-card--photo speaker-card--bio">
+  <div class="speaker-card speaker-card--photo">
     <img src="/assets/gwenael-joret.webp" alt="Gwenaël Joret" class="speaker-card__photo" />
     <div class="speaker-card__info">
       <h3><a href="https://gjoret.be/">Gwenaël Joret</a></h3>
       <p>Université libre de Bruxelles</p>
     </div>
-    <p class="speaker-card__bio">Gwenaël Joret is a professor of computer science at the Université libre de Bruxelles. His research in combinatorics spans graph theory, partial orders, and combinatorial optimization. He studies how forbidding a pattern shapes a graph and how many linear orders are needed to describe a partial order. With coauthors, he settled the planar queue-number conjecture, a longstanding question about how to arrange the edges of a planar graph. Their proof shows that every planar graph fits inside a product built from a path and a graph of bounded treewidth. His work on tree minors gives a sharp bound relating how many disjoint models of a tree fit in a graph to how many vertices must be removed to destroy every model. <a href="https://arxiv.org/abs/1904.04791">Planar graph layouts</a> · <a href="https://arxiv.org/abs/2403.06370">Tree minors</a></p>
   </div>
-  <div class="speaker-card speaker-card--photo speaker-card--bio">
+  <div class="speaker-card speaker-card--photo">
     <img src="/assets/szymon-torunczyk.webp" alt="Szymon Toruńczyk" class="speaker-card__photo" />
     <div class="speaker-card__info">
       <h3><a href="https://www.mimuw.edu.pl/~szymtor/">Szymon Toruńczyk</a></h3>
       <p>University of Warsaw</p>
     </div>
-    <p class="speaker-card__bio">Szymon Toruńczyk is an associate professor at the University of Warsaw. His research spans graph algorithms, finite model theory, and database theory. He introduced flip-width, a measure of graph structure defined by a pursuit game, and leads the ERC-funded BUKA project. With coauthors, he proved in November 2026 that first-order model checking is fixed-parameter tractable on every monadically dependent graph class, establishing the limits of FO-model checking. <a href="https://arxiv.org/abs/2611.08143">Model-checking paper</a> · <a href="https://arxiv.org/abs/2302.00352">Flip-width paper</a> · <a href="https://sites.google.com/view/buka-project/home">BUKA project</a></p>
   </div>
 </div>
+
+<p class="speaker-card__bio">Gwenaël Joret is a professor of computer science at the Université libre de Bruxelles. His research in combinatorics spans graph theory, partial orders, and combinatorial optimization. He studies how forbidding a pattern shapes a graph and how many linear orders are needed to describe a partial order. With coauthors, he settled the planar queue-number conjecture, a longstanding question about how to arrange the edges of a planar graph. Their proof shows that every planar graph fits inside a product built from a path and a graph of bounded treewidth. His work on tree minors gives a sharp bound relating how many disjoint models of a tree fit in a graph to how many vertices must be removed to destroy every model.</p>
+
+<p class="speaker-card__bio">Szymon Toruńczyk is an associate professor at the University of Warsaw. His research spans graph algorithms, finite model theory, and database theory. He introduced flip-width, a measure of graph structure defined by a pursuit game, and leads the ERC-funded BUKA project. With coauthors, he proved in November 2026 that first-order model checking is fixed-parameter tractable on every monadically dependent graph class, establishing the limits of FO-model checking. <a href="https://sites.google.com/view/buka-project/home">BUKA project</a></p>
 
 <p><small>Portraits from <a href="https://gjoret.be/">Gwenaël Joret’s homepage</a> and <a href="https://www.mimuw.edu.pl/~szymtor/">Szymon Toruńczyk’s homepage</a>.</small></p>
 
@@ -76,7 +78,7 @@ The school runs from February 15 - 19, 2027.
 
 [Register here](https://indico.ibs.re.kr/event/1487/). The organizers will review applications, and only the ones who get a confirmation email will be considered registered.
 
-- **Accommodation support.** If you need a place to stay, select the accommodation option when you register. KAIST dormitory rooms are shared by two or three people and are assigned on a first-come, first-served basis.
+**Accommodation support.** If you need a place to stay, select the accommodation option when you register. KAIST dormitory rooms are shared by two or three people and are assigned on a first-come, first-served basis.
 
 ## Organizers
 

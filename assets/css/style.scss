@@ -339,26 +339,13 @@ img { max-width: 100%; height: auto; }
   color: #fff;
 }
 
-
-.winter-deadline {
-  display: flex;
-  flex-wrap: wrap;
+.event-info.winter-deadline {
   align-items: center;
-  justify-content: space-between;
-  gap: 0.5rem 1.5rem;
-  margin: 0.5rem 0 1rem;
-  padding: 0.85rem 1.25rem;
-  color: #342500;
   background: #fff2c4;
-  border: 1px solid #dfbf65;
-  border-left: 5px solid #b77600;
-  border-radius: var(--radius-md);
+  border-color: #dfbf65;
   animation: winter-deadline-pulse 1.7s ease-in-out 2;
 }
 
-.winter-deadline div { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.15rem 0.75rem; }
-.winter-deadline time { font-size: 1.2rem; font-weight: 800; }
-.winter-deadline a { color: inherit; font-weight: 700; }
 .registration-deadline-date { color: #ad202e; }
 @keyframes winter-deadline-pulse {
   50% { background-color: #ffe090; }
@@ -368,12 +355,6 @@ img { max-width: 100%; height: auto; }
   background:
     linear-gradient(90deg, rgba(11, 32, 56, 0.9), rgba(11, 32, 56, 0.6) 50%, transparent 86%),
     #16314e url("/assets/daejeon-winter.webp") center 54% / cover no-repeat;
-}
-
-.year-hero--winter .year-hero__eyebrow { color: #d1e8fa; }
-
-.main-content .year-hero--winter .year-hero__year {
-  font-size: clamp(2.6rem, 7.8vw, 5.4rem);
 }
 
 .year-hero__tagline {
@@ -713,30 +694,6 @@ img { max-width: 100%; height: auto; }
   max-width: 15rem;
 }
 
-
-// Speaker profiles with a biography below the portrait and affiliation.
-.speaker-card--bio {
-  display: grid;
-  grid-template-columns: 7rem minmax(0, 1fr);
-  grid-template-rows: auto 1fr;
-  gap: 0 1rem;
-}
-
-.speaker-card--bio .speaker-card__photo {
-  width: 100%;
-  height: 7.4rem;
-}
-
-.speaker-card--bio .speaker-card__bio {
-  grid-column: 1 / -1;
-  padding: 1rem 1.15rem;
-  margin: 0;
-  border-top: 1px solid var(--line);
-  color: var(--ink-soft);
-  font-size: 1rem;
-  line-height: 1.6;
-}
-
 // legacy speaker portrait (2024–2025 program includes)
 img.speaker {
   width: 200px;
@@ -990,6 +947,12 @@ $rc:  #fce4d6;  $rcb: rgba(180, 90, 30, 0.35);
 .schedule-card--discussion { background: #f0bcea; border-color: rgba(160, 70, 140, 0.3); }
 .schedule-card--break      { background: #e9edff; border-color: rgba(34, 48, 214, 0.22); }
 .schedule-card--welcome    { background: #fff6d8; border-color: rgba(200, 160, 0, 0.35); }
+
+.main-content table.schedule-desktop .winter-welcome,
+.schedule-card.winter-welcome {
+  color: var(--ultra-deep);
+  background: #e4edff;
+}
 
 // ─── Legacy timetable (2024–2025 pages) ──────────────────────────────────────
 
