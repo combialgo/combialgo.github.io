@@ -46,7 +46,7 @@ school_label: 겨울학교
       <h3><a href="https://www.mimuw.edu.pl/~szymtor/">Szymon Toruńczyk</a></h3>
       <p>University of Warsaw</p>
     </div>
-    <p class="speaker-card__bio">Szymon Toruńczyk는 바르샤바 대학교 부교수로, 그래프 알고리즘, 유한 모델 이론, 데이터베이스 이론을 연구합니다. 추격 게임을 통해 그래프의 구조를 측정하는 개념인 플립 너비(flip-width)를 도입했으며, 유럽연구위원회(ERC)가 지원하는 BUKA 프로젝트를 이끌고 있습니다. 2026년 11월에는 공동 연구자들과 함께 모든 단항 종속 그래프 클래스(monadically dependent graph classes)에서 일차 논리 모델 검사가 고정 매개변수 알고리즘으로 가능함을 증명해 알고리즘 모델 이론의 미해결 문제를 해결했습니다. <a href="https://arxiv.org/abs/2611.08143">모델 검사 논문</a> · <a href="https://arxiv.org/abs/2302.00352">플립 너비 논문</a> · <a href="https://sites.google.com/view/buka-project/home">BUKA 프로젝트</a></p>
+    <p class="speaker-card__bio">Szymon Toruńczyk는 바르샤바 대학교 부교수로, 그래프 알고리즘, 유한 모델 이론, 데이터베이스 이론을 연구합니다. 추격 게임을 통해 그래프의 구조를 측정하는 개념인 플립 너비(flip-width)를 도입했으며, 유럽연구위원회(ERC)가 지원하는 BUKA 프로젝트를 이끌고 있습니다. 2026년 11월에는 공동 연구자들과 함께 모든 단항 종속 그래프 클래스(monadically dependent graph classes)에서 일차 논리 모델 검사가 고정 매개변수 알고리즘으로 가능함을 증명해 일차 논리 모델 검사의 한계를 규명했습니다. <a href="https://arxiv.org/abs/2611.08143">모델 검사 논문</a> · <a href="https://arxiv.org/abs/2302.00352">플립 너비 논문</a> · <a href="https://sites.google.com/view/buka-project/home">BUKA 프로젝트</a></p>
   </div>
 </div>
 

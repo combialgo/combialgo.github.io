@@ -46,7 +46,7 @@ school_label: winter school
       <h3><a href="https://www.mimuw.edu.pl/~szymtor/">Szymon Toruńczyk</a></h3>
       <p>University of Warsaw</p>
     </div>
-    <p class="speaker-card__bio">Szymon Toruńczyk is an associate professor at the University of Warsaw. His research spans graph algorithms, finite model theory, and database theory. He introduced flip-width, a measure of graph structure defined by a pursuit game, and leads the ERC-funded BUKA project. With coauthors, he proved in November 2026 that first-order model checking is fixed-parameter tractable on every monadically dependent graph class, resolving an open problem in algorithmic model theory. <a href="https://arxiv.org/abs/2611.08143">Model-checking paper</a> · <a href="https://arxiv.org/abs/2302.00352">Flip-width paper</a> · <a href="https://sites.google.com/view/buka-project/home">BUKA project</a></p>
+    <p class="speaker-card__bio">Szymon Toruńczyk is an associate professor at the University of Warsaw. His research spans graph algorithms, finite model theory, and database theory. He introduced flip-width, a measure of graph structure defined by a pursuit game, and leads the ERC-funded BUKA project. With coauthors, he proved in November 2026 that first-order model checking is fixed-parameter tractable on every monadically dependent graph class, establishing the limits of FO-model checking. <a href="https://arxiv.org/abs/2611.08143">Model-checking paper</a> · <a href="https://arxiv.org/abs/2302.00352">Flip-width paper</a> · <a href="https://sites.google.com/view/buka-project/home">BUKA project</a></p>
   </div>
 </div>
 
