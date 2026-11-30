@@ -4,7 +4,7 @@ description: "Annual event pages for the Summer School on Combinatorics and Algo
 encoding: utf-8
 lang: ko-KR
 
-# Years of the summer school, oldest first.
+# Event directories in navigation order. Use label when the display name differs.
 # The site header pager and the "other years" navigation are generated from this list.
 event_years:
   - year: "2024"
@@ -12,6 +12,9 @@ event_years:
   - year: "2025"
     venue: "POSTECH"
   - year: "2026"
+    venue: "KAIST, Daejeon"
+  - year: "winter-2027"
+    label: "Winter 2027"
     venue: "KAIST, Daejeon"
   - year: "2027"
     venue: "Seoul"

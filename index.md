@@ -12,6 +12,19 @@ description: "Browse the 2024, 2025, 2026, and 2027 summer school pages."
 
   <div class="year-cards year-cards--featured">
     <article class="year-card year-card--featured">
+      <p class="year-card__badge">개최 예정</p>
+      <h2>Winter 2027</h2>
+      <p class="year-card__subtitle">KAIST, 대전</p>
+      <dl class="year-card__meta">
+        <dt>날짜</dt>
+        <dd>2027년 2월 15일~19일</dd>
+        <dt>연사</dt>
+        <dd>Gwenaël Joret (Université libre de Bruxelles), Szymon Toruńczyk (University of Warsaw)</dd>
+      </dl>
+      <p><a class="year-card__link" href="/winter-2027/">Winter 2027 페이지 보기</a></p>
+    </article>
+
+    <article class="year-card year-card--featured">
       <p class="year-card__badge">Upcoming</p>
       <h2>2027</h2>
       <p class="year-card__subtitle">Seoul</p>
