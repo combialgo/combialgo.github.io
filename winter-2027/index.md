@@ -68,7 +68,7 @@ Gwenaël Joret 교수와 Szymon Toruńczyk 교수가 각각 연속 강의를 진
 
 **참가 등록 마감일** · <time class="registration-deadline-date" datetime="2027-01-15">2027년 1월 15일</time>
 
-[여기에서 등록하세요](https://indico.ibs.re.kr/event/1487/). 신청서는 주최 측에서 검토합니다.
+[여기에서 등록하세요](https://indico.ibs.re.kr/event/1487/). 조직위원회에서 신청서를 검토하며, 등록 확인 이메일을 받으신 분에 한해 등록이 완료됩니다.
 
 - **숙박 지원.** 숙소가 필요한 분은 참가 등록 시 숙박 지원 항목을 선택해 주세요. KAIST 기숙사의 2인실 또는 3인실을 선착순으로 배정합니다.
 

@@ -68,7 +68,7 @@ The school runs from February 15 - 19, 2027.
 
 **Registration deadline** · <time class="registration-deadline-date" datetime="2027-01-15">January 15, 2027</time>
 
-[Register here](https://indico.ibs.re.kr/event/1487/). The organizers review applications.
+[Register here](https://indico.ibs.re.kr/event/1487/). The organizers will review applications, and only the ones who get a confirmation email will be considered registered.
 
 - **Accommodation support.** If you need a place to stay, select the accommodation option when you register. KAIST dormitory rooms are shared by two or three people and are assigned on a first-come, first-served basis.
 
