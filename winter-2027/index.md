@@ -38,7 +38,7 @@ school_label: 겨울학교
       <h3><a href="https://gjoret.be/">Gwenaël Joret</a></h3>
       <p>Université libre de Bruxelles</p>
     </div>
-    <p class="speaker-card__bio">Gwenaël Joret는 브뤼셀 자유 대학교(ULB) 컴퓨터과학과 교수입니다. 경로와 트리를 이용해 복잡한 그래프의 구조를 설명하는 방법을 연구합니다. 공동 연구자들과 함께 평면 그래프의 변을 어떻게 배열할 수 있는지에 관한 오랜 문제인 평면 그래프의 큐 수(queue-number) 추측을 해결했습니다. 이 증명의 핵심은 모든 평면 그래프가 경로와 트리 너비(treewidth)가 제한된 그래프의 곱에 부분 그래프로 들어간다는 점입니다. 트리 마이너에 관한 연구에서는 주어진 트리의 마이너 모델을 서로 겹치지 않게 최대 몇 개까지 찾을 수 있는지에 따라, 모든 모델을 없애려면 꼭짓점을 최대 몇 개 지워야 하는지에 대한 최적 상한을 구했습니다. <a href="https://arxiv.org/abs/1904.04791">평면 그래프의 배치</a> · <a href="https://arxiv.org/abs/2403.06370">트리 마이너</a></p>
+    <p class="speaker-card__bio">Gwenaël Joret는 브뤼셀 자유 대학교(ULB) 컴퓨터과학과 교수입니다. 조합론을 연구하며, 주요 관심 분야는 그래프 이론, 부분 순서, 조합 최적화입니다. 특정 패턴을 배제하면 그래프의 구조가 어떻게 달라지는지, 또 하나의 부분 순서를 표현하는 데 선형 순서가 몇 개 필요한지 등을 연구합니다. 공동 연구자들과 함께 평면 그래프의 변을 어떻게 배열할 수 있는지에 관한 오랜 문제인 평면 그래프의 큐 수(queue-number) 추측을 해결했습니다. 이 증명의 핵심은 모든 평면 그래프가 경로와 트리 너비(treewidth)가 제한된 그래프의 곱에 부분 그래프로 들어간다는 점입니다. 트리 마이너에 관한 연구에서는 주어진 트리의 마이너 모델을 서로 겹치지 않게 최대 몇 개까지 찾을 수 있는지에 따라, 모든 모델을 없애려면 꼭짓점을 최대 몇 개 지워야 하는지에 대한 최적 상한을 구했습니다. <a href="https://arxiv.org/abs/1904.04791">평면 그래프의 배치</a> · <a href="https://arxiv.org/abs/2403.06370">트리 마이너</a></p>
   </div>
   <div class="speaker-card speaker-card--photo speaker-card--bio">
     <img src="/assets/szymon-torunczyk.webp" alt="Szymon Toruńczyk" class="speaker-card__photo" />
