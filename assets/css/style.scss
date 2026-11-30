@@ -339,6 +339,19 @@ img { max-width: 100%; height: auto; }
   color: #fff;
 }
 
+
+.year-hero--winter {
+  background:
+    linear-gradient(90deg, rgba(11, 32, 56, 0.9), rgba(11, 32, 56, 0.6) 50%, transparent 86%),
+    #16314e url("/assets/daejeon-winter.webp") center 54% / cover no-repeat;
+}
+
+.year-hero--winter .year-hero__eyebrow { color: #d1e8fa; }
+
+.main-content .year-hero--winter .year-hero__year {
+  font-size: clamp(2.6rem, 7.8vw, 5.4rem);
+}
+
 .year-hero__tagline {
   margin: 0.9rem 0 0;
   font-family: var(--font-display);
@@ -674,6 +687,30 @@ img { max-width: 100%; height: auto; }
 
 .speaker-card--photo .speaker-card__info p {
   max-width: 15rem;
+}
+
+
+// Speaker profiles with a biography below the portrait and affiliation.
+.speaker-card--bio {
+  display: grid;
+  grid-template-columns: 7rem minmax(0, 1fr);
+  grid-template-rows: auto 1fr;
+  gap: 0 1rem;
+}
+
+.speaker-card--bio .speaker-card__photo {
+  width: 100%;
+  height: 7.4rem;
+}
+
+.speaker-card--bio .speaker-card__bio {
+  grid-column: 1 / -1;
+  padding: 1rem 1.15rem;
+  margin: 0;
+  border-top: 1px solid var(--line);
+  color: var(--ink-soft);
+  font-size: 1rem;
+  line-height: 1.6;
 }
 
 // legacy speaker portrait (2024–2025 program includes)

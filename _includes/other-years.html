@@ -15,7 +15,7 @@
 
 <div class="year-nav">
   {% for y in site.event_years reversed %}
-    {% unless include.exclude == y.year %}<a href="/{{ y.year }}/{{ yr_suffix }}" class="year-nav__link">{{ y.year }} — {{ y.venue }}</a>{% endunless %}
+    {% unless include.exclude == y.year %}<a href="/{{ y.year }}/{{ yr_suffix }}" class="year-nav__link">{{ y.label | default: y.year }} — {{ y.venue }}</a>{% endunless %}
   {% endfor %}
   <a href="{{ all_href }}" class="year-nav__link year-nav__link--all">{{ all_label }}</a>
 </div>

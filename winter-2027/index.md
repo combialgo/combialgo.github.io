@@ -1,0 +1,80 @@
+---
+title: 2027 조합론 및 알고리듬 겨울학교
+description: "2027년 2월 15일부터 19일까지 대전 KAIST에서 열리는 조합론 및 알고리듬 겨울학교. 초청 연사는 Gwenaël Joret와 Szymon Toruńczyk입니다."
+series_title: 조합론 및 알고리듬 겨울학교
+school_label: 겨울학교
+---
+
+<header class="year-hero year-hero--winter">
+  <p class="year-hero__eyebrow">조합론 및 알고리듬 겨울학교</p>
+  <h1 class="year-hero__year">Winter 2027</h1>
+  <p class="year-hero__tagline">KAIST, 대전</p>
+</header>
+
+<div class="event-info">
+  <div class="event-info__item">
+    <span class="event-info__label">날짜</span>
+    2027년 2월 15일~19일
+  </div>
+  <div class="event-info__item">
+    <span class="event-info__label">장소</span>
+    KAIST, 대전
+  </div>
+</div>
+
+<p class="year-page-intro">2027 조합론 및 알고리듬 겨울학교가 대전 KAIST에서 열립니다. 학생과 신진 연구자를 대상으로, 정규 대학 강의에서 접하기 어려운 이산수학과 이론 컴퓨터 과학의 주제를 다룹니다.</p>
+
+## 연사
+
+<div class="speaker-cards speaker-cards--photo">
+  <div class="speaker-card speaker-card--photo speaker-card--bio">
+    <img src="/assets/gwenael-joret.webp" alt="Gwenaël Joret" class="speaker-card__photo" />
+    <div class="speaker-card__info">
+      <h3><a href="https://gjoret.be/">Gwenaël Joret</a></h3>
+      <p>Université libre de Bruxelles</p>
+    </div>
+    <p class="speaker-card__bio">Gwenaël Joret는 컴퓨터과학 교수로, 그래프와 부분순서집합을 연구합니다. 그래프의 구조가 색칠에 어떤 영향을 주는지, 주어진 부분순서를 나타내려면 몇 개의 선형순서가 필요한지 탐구합니다.</p>
+  </div>
+  <div class="speaker-card speaker-card--photo speaker-card--bio">
+    <img src="/assets/szymon-torunczyk.webp" alt="Szymon Toruńczyk" class="speaker-card__photo" />
+    <div class="speaker-card__info">
+      <h3><a href="https://mimuw.edu.pl/en/employees/2213/">Szymon Toruńczyk</a></h3>
+      <p>University of Warsaw</p>
+    </div>
+    <p class="speaker-card__bio">Szymon Toruńczyk는 바르샤바 대학교 정보학연구소의 부교수입니다. 논리학과 그래프 알고리즘을 접목해, 그래프가 어떤 구조를 가질 때 그에 관한 질의에 효율적으로 답할 수 있는지 연구합니다.</p>
+  </div>
+</div>
+
+<p><small>연사 사진 출처는 <a href="https://gjoret.be/">Gwenaël Joret의 홈페이지</a>와 <a href="https://en.uw.edu.pl/logical-structure-of-graphs/">Mirosław Kaźmierczak / 바르샤바 대학교</a>입니다.</small></p>
+
+## 프로그램
+
+Gwenaël Joret와 Szymon Toruńczyk가 각각 연속 강의를 진행합니다. 매일 조별 연습과 문제풀이 시간을 통해 강의 내용을 함께 살펴봅니다. 강의 제목과 초록은 추후 공지합니다.
+
+## 일정
+
+겨울학교는 2월 15일(월)부터 19일(금)까지 열립니다. 일자별 시간표는 추후 공지합니다.
+
+## 등록
+
+**참가 등록 마감일** · <time datetime="2027-01-15">2027년 1월 15일</time>
+
+[IBS Indico에서 참가 신청](https://indico.ibs.re.kr/event/1487/)을 할 수 있습니다. 신청서는 주최 측에서 검토합니다. 숙박 지원 인원은 한정되어 있습니다.
+
+## 공동 조직위원장
+
+- Eunjung Kim
+- Jungho Ahn
+- O-joung Kwon
+- Roohani Sharma
+- Sebastian Wiederrecht
+
+## 행사 안내
+
+### 행사 장소 및 현장 등록
+
+대전광역시 유성구 대학로 291, KAIST.
+
+강의실, 조별 문제풀이 공간, 현장 등록 장소와 시간은 추후 공지합니다.
+
+{% include other-years.html exclude="winter-2027" %}
