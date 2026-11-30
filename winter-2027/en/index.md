@@ -86,10 +86,20 @@ The school runs from Monday, February 15 through Friday, February 19, 2027.
 
 ## Local Information
 
-### Venue and arrival
+### Venue and registration
 
-KAIST, 291 Daehak-ro, Yuseong-gu, Daejeon, South Korea.
+- **Dates**: February 15–19, 2027
+- **Venue**: TBA
+- **Registration desk**: TBA
 
-The lecture hall, rooms for group exercises, and on-site check-in details will be announced later.
+### Classrooms and problem-solving rooms
+
+- **Main lecture room**: TBA
+- **Rooms available for problem-solving and small-group discussions**: TBA
+
+### Banquet
+
+- **Date and time**: TBA
+- **Venue**: TBA
 
 {% include other-years.html exclude="winter-2027" lang="en" %}
