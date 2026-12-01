@@ -58,7 +58,43 @@ school_label: 겨울학교
 
 ## 프로그램
 
-Gwenaël Joret 교수와 Szymon Toruńczyk 교수가 각각 연속 강의를 진행합니다. 매일 조별 연습과 문제풀이 시간을 통해 강의 내용을 함께 살펴봅니다.<br>강의 제목과 초록은 곧 공지합니다.
+Gwenaël Joret 교수와 Szymon Toruńczyk 교수가 각각 연속 강의를 진행합니다. 매일 조별 연습과 문제풀이 시간을 통해 강의 내용을 함께 살펴봅니다.
+
+<section class="program-speaker">
+  <a href="https://gjoret.be/" class="program-speaker__photo-link">
+    <img src="/assets/gwenael-joret.webp" alt="Gwenaël Joret" class="program-speaker__photo" />
+  </a>
+  <div class="program-speaker__body" markdown="1">
+
+### [Gwenaël Joret 교수](https://gjoret.be/){:.program-speaker__name}
+
+#### How to decompose a graph? Pathwidth, treewidth, and friends (그래프를 어떻게 분해할까? 경로 너비, 트리 너비와 그 친구들)
+
+**강의 초록(잠정)**
+
+경로 너비와 트리 너비는 그래프를 여러 조각으로 분해하여 경로나 트리를 따라 배열할 때 각 조각의 크기를 얼마나 작게 할 수 있는지를 나타냅니다. 트리 마이너 배제 정리에 따르면, 주어진 트리를 마이너로 포함하지 않는 그래프의 경로 너비는 그 트리에만 의존하는 상한을 갖습니다. 그렇다면 그 트리가 마이너로 나타나지만 서로 겹치지 않는 곳에서는 몇 번밖에 나타나지 않는다면 어떨까요? 트리 마이너에 대한 에르되시–포셔 성질은 서로 꼭짓점을 공유하지 않는 트리 모델의 최대 개수와 모든 모델에 걸치는 꼭짓점 집합의 최소 크기 사이의 관계를 설명합니다.
+
+이 강의에서는 트리 마이너 배제 정리의 블로업(blow-up) 버전을 포함해 이러한 결과의 증명 기법을 살펴봅니다. 분해의 각 조각이 그래프의 각 층과 어떻게 만나는지 살펴보면서 층별 경로 너비와 층별 트리 너비를 공부합니다. 마지막으로 인수분해 정리를 그래프 분해 연구에 활용하는 방법을 다룹니다. 반군에 대한 Simon의 인수분해 숲 정리를 경로 너비가 유계인 그래프에 적용하고, Colcombet의 정리를 트리 너비가 유계인 그래프에 적용합니다.
+
+  </div>
+</section>
+
+<section class="program-speaker">
+  <a href="https://www.mimuw.edu.pl/~szymtor/" class="program-speaker__photo-link">
+    <img src="/assets/szymon-torunczyk.webp" alt="Szymon Toruńczyk" class="program-speaker__photo" />
+  </a>
+  <div class="program-speaker__body" markdown="1">
+
+### [Szymon Toruńczyk 교수](https://www.mimuw.edu.pl/~szymtor/){:.program-speaker__name}
+
+#### Graphs and logic (그래프와 논리)
+
+그래프 너비 매개변수는 구조적 그래프 이론에서 핵심적인 역할을 합니다. 이러한 매개변수는 그래프가 특정한 형태의 분해를 갖는지를 나타냅니다. 대표적인 예는 트리 분해에 기반한 트리 너비입니다. 매개변수의 값이 상수로 제한된 그래프에서는 이러한 분해가 그래프의 조합적, 알고리즘적, 논리적 성질을 이해하는 데 유용합니다. 그 밖에 연구되어 온 매개변수로는 클릭 너비(clique-width), 트윈 너비(twin-width), 일반화된 색칠 수(generalized coloring numbers)가 있습니다. 이 매개변수들은 논리, 게임, 램지 이론의 성질을 통해 서로 무관해 보이는 여러 방식으로 특징지을 수 있습니다. 이러한 관계를 살펴보면 매개변수 알고리즘뿐 아니라 계산기하학과 바프니크–체르보넨키스 이론의 문제들과도 연결된다는 것을 알 수 있습니다.
+
+이 강의에서는 이러한 개념과 그 사이의 관계를 살펴보고, 구조적 그래프 이론, 유한 모델 이론, 매개변수 알고리즘이 만나는 이 분야의 최근 연구 성과를 개관합니다.
+
+  </div>
+</section>
 
 ## 일정
 
