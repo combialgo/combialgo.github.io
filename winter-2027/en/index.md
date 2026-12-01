@@ -58,7 +58,24 @@ school_label: winter school
 
 ## Program
 
-Prof. Gwenaël Joret and Prof. Szymon Toruńczyk will each give a lecture series. Daily group exercises and recitations will give participants time to work through the material together.<br>Titles and abstracts of the lectures are coming soon.
+Prof. Gwenaël Joret and Prof. Szymon Toruńczyk will each give a lecture series. Daily group exercises and recitations will give participants time to work through the material together.<br>The title and abstract of Prof. Joret’s lecture series are coming soon.
+
+<section class="program-speaker">
+  <a href="https://www.mimuw.edu.pl/~szymtor/" class="program-speaker__photo-link">
+    <img src="/assets/szymon-torunczyk.webp" alt="Szymon Toruńczyk" class="program-speaker__photo" />
+  </a>
+  <div class="program-speaker__body" markdown="1">
+
+### [Prof. Szymon Toruńczyk](https://www.mimuw.edu.pl/~szymtor/){:.program-speaker__name}
+
+#### Graphs and logic
+
+Graph width parameters play a central role in structural graph theory. They describe the existence of certain graph decompositions. The prototypical graph width parameter is treewidth, which is based on tree decompositions. Such decompositions are often useful for obtaining combinatorial, algorithmic, and logical insights into graphs for which the parameters are bounded by a constant. Other studied parameters include clique-width, twin-width, and generalized coloring numbers. Those parameters admit seemingly unrelated characterizations in terms of logic, games, and Ramsey-theoretic properties. Studying those connections reveals further links with parameterised algorithms, and with problems in computational geometry and Vapnik-Chervonenkis theory.
+
+We will study those notions and connections, and survey recent progress in the area, which lies at the frontier of structural graph theory, finite model theory, and parameterised algorithms.
+
+  </div>
+</section>
 
 ## Schedule
 
