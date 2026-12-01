@@ -58,7 +58,26 @@ school_label: 겨울학교
 
 ## 프로그램
 
-Gwenaël Joret 교수와 Szymon Toruńczyk 교수가 각각 연속 강의를 진행합니다. 매일 조별 연습과 문제풀이 시간을 통해 강의 내용을 함께 살펴봅니다.<br>Joret 교수의 강의 제목과 초록은 곧 공지합니다.
+Gwenaël Joret 교수와 Szymon Toruńczyk 교수가 각각 연속 강의를 진행합니다. 매일 조별 연습과 문제풀이 시간을 통해 강의 내용을 함께 살펴봅니다.
+
+<section class="program-speaker">
+  <a href="https://gjoret.be/" class="program-speaker__photo-link">
+    <img src="/assets/gwenael-joret.webp" alt="Gwenaël Joret" class="program-speaker__photo" />
+  </a>
+  <div class="program-speaker__body" markdown="1">
+
+### [Gwenaël Joret 교수](https://gjoret.be/){:.program-speaker__name}
+
+#### How to decompose a graph? Pathwidth, treewidth, and friends (그래프를 어떻게 분해할까? 경로 너비, 트리 너비와 그 친구들)
+
+**강의 초록(잠정)**
+
+경로 너비와 트리 너비는 그래프를 여러 조각으로 분해하여 경로나 트리를 따라 배열할 때 각 조각의 크기를 얼마나 작게 할 수 있는지를 나타냅니다. 트리 마이너 배제 정리에 따르면, 주어진 트리를 마이너로 포함하지 않는 그래프의 경로 너비는 그 트리에만 의존하는 상한을 갖습니다. 그렇다면 그 트리가 마이너로 나타나지만 서로 겹치지 않는 곳에서는 몇 번밖에 나타나지 않는다면 어떨까요? 트리 마이너에 대한 에르되시–포셔 성질은 서로 꼭짓점을 공유하지 않는 트리 모델의 최대 개수와 모든 모델에 걸치는 꼭짓점 집합의 최소 크기 사이의 관계를 설명합니다.
+
+이 강의에서는 트리 마이너 배제 정리의 블로업(blow-up) 버전을 포함해 이러한 결과의 증명 기법을 살펴봅니다. 분해의 각 조각이 그래프의 각 층과 어떻게 만나는지 살펴보면서 층별 경로 너비와 층별 트리 너비를 공부합니다. 마지막으로 인수분해 정리를 그래프 분해 연구에 활용하는 방법을 다룹니다. 반군에 대한 Simon의 인수분해 숲 정리를 경로 너비가 유계인 그래프에 적용하고, Colcombet의 정리를 트리 너비가 유계인 그래프에 적용합니다.
+
+  </div>
+</section>
 
 <section class="program-speaker">
   <a href="https://www.mimuw.edu.pl/~szymtor/" class="program-speaker__photo-link">

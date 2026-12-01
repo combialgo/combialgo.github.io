@@ -58,7 +58,26 @@ school_label: winter school
 
 ## Program
 
-Prof. Gwenaël Joret and Prof. Szymon Toruńczyk will each give a lecture series. Daily group exercises and recitations will give participants time to work through the material together.<br>The title and abstract of Prof. Joret’s lecture series are coming soon.
+Prof. Gwenaël Joret and Prof. Szymon Toruńczyk will each give a lecture series. Daily group exercises and recitations will give participants time to work through the material together.
+
+<section class="program-speaker">
+  <a href="https://gjoret.be/" class="program-speaker__photo-link">
+    <img src="/assets/gwenael-joret.webp" alt="Gwenaël Joret" class="program-speaker__photo" />
+  </a>
+  <div class="program-speaker__body" markdown="1">
+
+### [Prof. Gwenaël Joret](https://gjoret.be/){:.program-speaker__name}
+
+#### How to decompose a graph? Pathwidth, treewidth, and friends
+
+**Tentative abstract**
+
+Pathwidth and treewidth measure how small the pieces of a graph decomposition can be when they are arranged along a path or a tree. The excluded tree minor theorem shows that forbidding a fixed tree as a minor forces a graph to have bounded pathwidth. What happens if the tree does occur as a minor, but only in a few disjoint places? The Erdős–Pósa property for tree minors relates the maximum number of vertex-disjoint models of the tree to the minimum number of vertices needed to meet every model.
+
+We will study the proof techniques behind these results, including a blow-up version of the excluded tree minor theorem. We will explore layered pathwidth and layered treewidth by asking how each piece of a decomposition meets the layers of a graph. Finally, we will see how factorization theorems can be used to study graph decompositions. We will apply Simon’s factorization forest theorem for semigroups to graphs of bounded pathwidth and Colcombet’s theorem to graphs of bounded treewidth.
+
+  </div>
+</section>
 
 <section class="program-speaker">
   <a href="https://www.mimuw.edu.pl/~szymtor/" class="program-speaker__photo-link">
