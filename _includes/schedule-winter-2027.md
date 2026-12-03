@@ -24,7 +24,7 @@
   {%- assign week_label = "일자별 시간표" -%}
 {%- endif -%}
 
-<div class="schedule-table-wrap">
+<div class="schedule-table-wrap" lang="{{ include.lang }}">
   <table class="timetable schedule-desktop" border="0" cellpadding="0" cellspacing="0">
     <col class="schedule-time-col">
     <col span="5" class="schedule-day-col">
@@ -307,7 +307,7 @@
   </table>
 </div>
 
-<div class="schedule-mobile" aria-label="{{ week_label }}">
+<div class="schedule-mobile" lang="{{ include.lang }}" aria-label="{{ week_label }}">
   <section class="schedule-day">
     <h3>{{ weekdays[0] }}</h3>
     <div class="schedule-card schedule-card--welcome winter-welcome"><time>14:00-14:15</time><span>{{ welcome }}</span></div>
