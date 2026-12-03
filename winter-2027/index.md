@@ -67,6 +67,8 @@ Gwenaël Joret 교수와 Szymon Toruńczyk 교수가 각각 연속 강의를 진
 
 [junghoahn@inha.ac.kr](mailto:junghoahn@inha.ac.kr), [eunjung.kim@kaist.ac.kr](mailto:eunjung.kim@kaist.ac.kr), [ojoungkwon@hanyang.ac.kr](mailto:ojoungkwon@hanyang.ac.kr), [roohani@ibs.re.kr](mailto:roohani@ibs.re.kr), [wiederrecht@kaist.ac.kr](mailto:wiederrecht@kaist.ac.kr)
 
+## 후원
+
 {% include support-winter-2027.md %}
 
 ## 행사 안내
